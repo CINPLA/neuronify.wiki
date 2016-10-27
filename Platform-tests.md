@@ -20,7 +20,7 @@ On all platforms, the following must work:
 - [ ] Spike detector plot
 - [ ] Firing rate plot
 - [ ] Loudspeaker
-- [ ] Adding and writing notes
+- [ ] Adding and writing notes
 
 ## Menus ##
 
